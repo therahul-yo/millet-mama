@@ -1,0 +1,49 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f6f5fa; color:#302343; font:15px/1.45 system-ui,sans-serif }
+.wrap { width:min(1140px,94%); margin:auto }
+header { background:#352052; color:white }
+header .wrap, strong, .row, .channel { display:flex; align-items:center; justify-content:space-between; gap:8px }
+header .wrap { min-height:80px }
+strong { font:bold 29px Georgia; letter-spacing:-1px }
+#mode { color:#ffdf87; font-size:14px; text-align:right }
+h1 { font-size:32px; letter-spacing:-1px; margin:28px 0 20px }
+h2 { font-size:21px; margin:0; letter-spacing:-.6px }
+.columns { display:grid; grid-template-columns: 40% 1fr; gap:24px; align-items:start; padding-bottom:50px }
+section { background:white; padding:26px; border:1px solid #e3dfeb; border-radius:18px; min-width:0 }
+label { display:block; font-weight:600; margin:16px 0 6px; font-size:14px }
+input,select,textarea,button { color:inherit; font:inherit; border-radius:9px; padding:10px; background:white; border:1px solid #d6d2df; max-width:100% }
+input,select,textarea,form button { width:100% }
+textarea { resize:vertical; min-height:96px; display:block }
+button { cursor:pointer; font-weight:600; padding:7px 12px; font-size:14px }
+button:hover { filter:brightness(.94) }
+button:disabled { opacity:.6 }
+form button { padding:12px; margin-top:14px; font-size:15px }
+#generate { background:#ffcf52; border:0 }
+#save,.active { color:white; background:#55368a }
+input[type=checkbox] { width:17px; height:17px; margin:0; accent-color:#55368a; flex-shrink:0 }
+.channel,.review { justify-content:flex-start }
+.review { display:flex; gap:9px; font-size:13px; font-weight:400 }
+small { font-weight:400; color:#706680 }
+.channel small { margin-left:auto }
+#dates { margin:26px 0 14px }
+[hidden] { display:none }
+#calendar { display:grid; grid-template-columns:repeat(7,1fr); text-align:center; gap:5px }
+#calendar div { background:#f6f5fa; padding:10px 0; min-height:64px; border-radius:8px; font-weight:600 }
+#calendar .today { background:#ffdf87 }
+#calendar small,article small,output { display:block }
+#posts { color:#635773; text-align:center }
+#alert,output { color:#943645; margin:14px 0 0 }
+#posts:not(:has(article)) { padding:48px 0 }
+article { border-top:1px solid #ece9f2; padding:18px 0; text-align:left; overflow-wrap:anywhere }
+article b { color:#352052 }
+article p { white-space:pre-wrap }
+article button { margin-top:10px }
+@media(max-width:850px) {
+  .columns { grid-template-columns:1fr }
+  section { padding:16px }
+  .row { flex-wrap:wrap }
+  strong { font-size:22px }
+  #mode { width:125px; font-size:12px }
+  #calendar small { font-size:11px }
+  button { padding:7px }
+}

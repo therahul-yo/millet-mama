@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Millet Mama · Content planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+  <strong><svg width="42" height="48" viewBox="0 0 42 48" aria-hidden="true">
+  <g fill="#ffcf52" transform="rotate(18 21 24)">
+  <ellipse cx="21" cy="8" rx="4" ry="7"/>
+  <path d="M9 11Q21 13 20 24Q9 23 9 11M33 11Q21 13 22 24Q33 23 33 11M8 24Q20 25 20 36Q8 35 8 24M34 24Q22 25 22 36Q34 35 34 24"/>
+  <path d="M21 35v11" stroke="#ffcf52" stroke-width="3"/></g></svg>Millet Mama</strong>
+  <span id="mode"></span>
+</div></header>
+<main class="wrap">
+  <h1>Content planner</h1>
+  <div class="columns">
+    <section>
+      <h2>Create a post</h2>
+      <form id="editor">
+        <label for="topic">Topic</label>
+        <input id="topic" list="ideas" maxlength="250" required placeholder="Choose an idea or type your own">
+        <datalist id="ideas"></datalist>
+        <label for="product">Product</label>
+        <select id="product"></select>
+        <button id="generate" type="button">✦ &nbsp; Generate drafts</button>
+        <label class="channel"><input type="checkbox" id="useTelegram" checked>Telegram <small>Once a week</small></label>
+        <textarea id="Telegram" aria-label="Telegram draft" placeholder="Write a short offer or product highlight"></textarea>
+        <label class="channel"><input type="checkbox" id="useDiscord" checked>Discord</label>
+        <textarea id="Discord" aria-label="Discord draft" placeholder="Start a conversation with your community"></textarea>
+        <label for="time">Publish time (IST)</label>
+        <input id="time" type="datetime-local" required>
+        <label class="review"><input type="checkbox" id="approved" required>I checked the facts, brand rules and permissions. No health claims, competitors or customer stories.</label>
+        <button id="save">Approve & schedule</button>
+        <output id="notice" role="status"></output>
+      </form>
+    </section>
+    <section>
+      <div class="row"><h2>Schedule</h2><div class="tabs">
+        <button id="week">Week</button><button id="month">Month</button><button id="history">History</button>
+      </div></div>
+      <div class="row" id="dates"><b id="range"></b><div>
+        <button id="prev" aria-label="Previous period">‹</button>
+        <button id="today">Today</button>
+        <button id="next" aria-label="Next period">›</button>
+      </div></div>
+      <div id="calendar"></div>
+      <p id="alert" role="status"></p>
+      <div id="posts"></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
